@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.home {
+  width: 100%;
+}
+
+
+.slider {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.collection {
+  padding: 50px 8%;
+  text-align: center;
+}
+
+.collection h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.collection p {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+.bag-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.bag-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.bag-card:hover {
+  transform: translateY(-8px);
+}
+
+.bag-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.bag-card h3 {
+  margin: 15px 0 8px;
+  font-size: 18px;
+}
+
+.bag-card p {
+  color: brown;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.bag-card button {
+  background: brown;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+@media (max-width: 768px) {
+  .bag-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .bag-container {
+    grid-template-columns: 1fr;
+  }
+}
+.shop-now-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #8b5938;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.shop-now-btn:hover {
+  background-color: #603b27;
+  transform: translateY(-3px);
+}
